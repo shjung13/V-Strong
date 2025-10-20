@@ -16,7 +16,8 @@ Reliable estimation of terrain traversability is critical for the successful dep
 Status | Name | Date
 :---:| --- | ---
 ⬜️| Code under preparation | 09/04/2025
-⬜️| Code release | Nov. 2025 (expected)
+⬜️| Apply for release approval | -
+⬜️| Code release | -
 
 ## License
 To be updated
